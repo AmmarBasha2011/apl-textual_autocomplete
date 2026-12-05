@@ -1,0 +1,20 @@
+{
+  "name": "textual_autocomplete",
+  "package": "textual-autocomplete",
+  "version": "1.0.0",
+  "title": "مكتبة textual_autocomplete — مكتبة textual_autocomplete للغة APL للغة APL",
+  "description": "مكتبة textual_autocomplete للغة APL. كلمات عربية للغة APL تلف حزمة textual_autocomplete.",
+  "entry": "textual_autocomplete_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textual-autocomplete"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textual_autocomplete"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textual_autocomplete"
+}
